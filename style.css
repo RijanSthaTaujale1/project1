@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: #4a90e2;
+  color: #fff;
+  padding: 32px 0 16px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 6px 18px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+nav a:hover {
+  background: #357abd;
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 24px;
+  flex: 1;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  margin-top: 40px;
+}
+
+footer p::before {
+  content: "© 2025 Connector Portal | Designed by You";
+}
+
+/* Category Styles for index.html */
+.category {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  margin-bottom: 28px;
+  padding: 24px;
+  text-align: center;
+  border: 2px solid #4a90e2;
+}
+
+.category h2 {
+  margin: 0;
+  color: #4a90e2;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+.category-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo-space {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  background: #f0f0f0;
+  border: 2px dashed #4a90e2;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-placeholder {
+  color: #4a90e2;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.category-content {
+  flex: 1;
+  text-align: center;
+}
+
+/* Location Form Styles for location.html */
+.location-form {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  padding: 32px 24px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.location-form h2 {
+  color: #4a90e2;
+  text-align: center;
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.form-group {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #444;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.form-group select:hover {
+  border-color: #4a90e2;
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.3);
+}
+
+.next-button {
+  width: 100%;
+  padding: 12px 24px;
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 16px;
+}
+
+.next-button:hover {
+  background: #357abd;
+}
+
+.next-button:active {
+  background: #2d5fa3;
+}
